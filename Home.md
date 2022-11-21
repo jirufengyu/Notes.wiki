@@ -1,9 +1,9 @@
 ### Paper write
-Some endeavors have been made to ...
-leverage充分利用
-depict 描述
-stimulate 促进
-evolve 发展
+Some endeavors have been made to ...  
+leverage充分利用  
+depict 描述  
+stimulate 促进  
+evolve 发展  
 
 
 
