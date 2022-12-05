@@ -4,7 +4,7 @@ leverage充分利用
 depict 描述  
 stimulate 促进  
 evolve 发展  
-it liberate us from manual prompt engineering and automates this process   
+it liberates us from manual prompt engineering and automates this process   
 
 
 
