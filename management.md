@@ -1,4 +1,4 @@
-##《Amp it up》--Frank Slootman
+## 《Amp it up》--Frank Slootman
 
 （1）加快节奏，时刻要求员工以更快的速度完成工作。
 
