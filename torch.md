@@ -13,3 +13,8 @@ TensorBoard端口：运行Tensorboard时指定的端口（默认为6006）
 服务器登陆端口：登录服务器时指定的端口（默认为22）
 
 `tensorboard --logdir ./tensorboard --port 6006`
+
+## 提前编译
+`python setup.py bdist_wheel`
+
+提前编译的包wheel在dist/下
