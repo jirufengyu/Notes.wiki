@@ -18,3 +18,16 @@ TensorBoard端口：运行Tensorboard时指定的端口（默认为6006）
 `python setup.py bdist_wheel`
 
 提前编译的包wheel在dist/下
+
+## Dataloader
+Dataloader中的sampler当采用多卡的时候需要用distributedsampler， lightning torch中自动会把sampler变成distributedsampler。
+
+Pin_memory=True通常没问题，如果爆Too many open files的错或者Pin memory thread exited unexpectedly。可以在文件中加上
+```
+import torch.multiprocessing
+
+torch.multiprocessing.set_sharing_strategy('file_system')
+```
+
+## 清空缓存
+torch.cuda.empty_cache()
