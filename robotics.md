@@ -1,7 +1,11 @@
 instrctions
+
 pick brown chip bag from top drawer and place on counter
+
 pick apple from white bowl
+
 pick rxbar chocolate from bottom drawer and place on counter
+
 pick green jalapeno chip bag from bottom drawer and place on counter
 
 noun phrase extraction
