@@ -29,3 +29,9 @@ ssh-keygen生成私钥和公钥
 `cat ROOT.tar.gz* > ROOT.tar.gz`
 
 `tar -zxf ROOT.tar.gz`
+
+## 端口转发
+
+`ssh -L 4333:localhost:8000 root@xxxxx -N -f`
+
+本地调用4333端口，就可以获得服务器8000端口上的结果
