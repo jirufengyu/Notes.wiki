@@ -42,7 +42,7 @@
 * libnvidia-ptxjitcompiler.so.* - the JIT (just-in-time) compiler for PTX files
 * libcudadebugger.so.* -GPU debugging support for CUDA Driver (CUDA 11.8 and later only)
 
-所以第一步我们先下载新版本的驱动器，驱动器地址在https://www.nvidia.com/Download/index.aspx?lang=en-us。根据我的硬件类型V100，linux，以及需求填好表后，如下图。这里没有填CUDA-12.3，是因为该硬件配置没有CUDA-12.3的选项，所以我们填一个更高版本的CUDA-12.4也可以适配。
+所以第一步我们先下载新版本的驱动器，[驱动器地址](https://www.nvidia.com/Download/index.aspx?lang=en-us)。根据我的硬件类型V100，linux，以及需求填好表后，如下图。这里没有填CUDA-12.3，是因为该硬件配置没有CUDA-12.3的选项，所以我们填一个更高版本的CUDA-12.4也可以适配。
 
 ![image](https://github.com/jirufengyu/Notes/assets/43691125/a043c42f-c210-4ce7-961c-e421063042c3)
 
