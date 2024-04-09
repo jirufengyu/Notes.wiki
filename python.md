@@ -56,3 +56,7 @@ with no_ssl_verification():
 
 ## jupyter notebook添加环境
 `python -m ipykernel install --user --name gapartnet`
+
+## pip 下载依赖并本地安装
+pip download -r requestments.txt
+pip -r requestments.txt  --no-index --find-links .
