@@ -42,11 +42,19 @@ ssh-keygen生成私钥和公钥
 
 ## 离线下载软件包并递归下载所有依赖
 https://blog.csdn.net/zgp210317/article/details/120586189
+
 先安装apt-rdepends
+
 sudo apt install apt-rdepends
+
 此命令将下载vim及所有依赖
+
 apt download $(apt-rdepends vim | grep -v "^ ")
+
 如果遇到错误
+
 E: Can't select candidate version from package debconf-2.0 as it has no candidate
+
 可以使用以下命令
+
 apt-get download $(apt-rdepends vim | grep -v "^ " | sed 's/debconf-2.0/debconf/g')
