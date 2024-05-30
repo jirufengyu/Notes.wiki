@@ -20,3 +20,5 @@ Batch Normalization的好处：
 4. 深层网络可以用sigmoid和tanh，因为BN抑制了梯度消失
 
 5. batch norm具有正则作用，减少过拟合
+
+6. batch norm放在ReLu前，因为ReLU激活函数输出非负，不能近似为高斯分布。
