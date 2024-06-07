@@ -58,3 +58,7 @@ E: Can't select candidate version from package debconf-2.0 as it has no candidat
 可以使用以下命令
 
 apt-get download $(apt-rdepends vim | grep -v "^ " | sed 's/debconf-2.0/debconf/g')
+
+## 下载工具
+aria2
+https://ivo-wang.github.io/2019/04/18/%E5%85%B3%E4%BA%8Earia2%E6%9C%80%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%AF%87/
