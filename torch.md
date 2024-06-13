@@ -34,3 +34,8 @@ torch.cuda.empty_cache()
 
 ## 混合精度训练
 当混合精度训练的时候, 最好不要在forward里计算loss， 或者说在forward里所有的精度要保持一致，否则可能在backward的时候出现精度不一致的错误。可以参考open-x-embodiment里mlp head的loss在外面计算，diffusion head在里面计算，具体原因还不知道
+
+## deepspeed和accelerate报错
+报错"up NCCL communicator and retreiving ncclUniqueld from [0] via c10d key-value store"
+
+可能是网卡问题，通过设置NCCL_SOCKET_IFNAME=eth0解决
