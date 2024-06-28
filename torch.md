@@ -39,3 +39,7 @@ torch.cuda.empty_cache()
 报错"up NCCL communicator and retreiving ncclUniqueld from [0] via c10d key-value store"
 
 可能是网卡问题，通过设置NCCL_SOCKET_IFNAME=eth0解决
+
+## 训练中梯度爆炸
+
+https://blog.csdn.net/weixin_44441131/article/details/106155293
