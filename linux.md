@@ -66,10 +66,10 @@ https://ivo-wang.github.io/2019/04/18/%E5%85%B3%E4%BA%8Earia2%E6%9C%80%E5%AE%8C%
 
 最简单命令
 
-`1、Download from WEB
-# aria2c -c -s 5 http://example.org/mylinux.iso
--c : 断点续传
--s : 使用线程数`
+`1、Download from WEB`
+`# aria2c -c -s 5 http://example.org/mylinux.iso`
+`-c : 断点续传`
+`-s : 使用线程数`
 
 ## git使用
 https://blog.csdn.net/m0_45234510/article/details/120181503
