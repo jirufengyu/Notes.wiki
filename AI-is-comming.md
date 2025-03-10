@@ -1,0 +1,1 @@
+https://unchartedterritories.tomaspueyo.com/p/ai-weeks-when-decades-happen
