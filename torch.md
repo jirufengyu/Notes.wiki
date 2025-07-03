@@ -43,3 +43,7 @@ torch.cuda.empty_cache()
 ## 训练中梯度爆炸
 
 https://blog.csdn.net/weixin_44441131/article/details/106155293
+
+## pycharm来debug torchrun
+script那里选择torch/distributed/run.py，下面参数框里填其他
+![image](https://github.com/user-attachments/assets/1f2920c9-239d-44e6-8366-a412c678821b)
